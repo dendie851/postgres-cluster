@@ -89,9 +89,9 @@ URL Repository : https://github.com/orgs/zalando/packages
 
 ## 3. Demo Video
 
-Here is a full demonstration video showing the PostgreSQL cluster initialization, failover mechanisms, and load balancer configurations:
+Here is the demonstration video showing the PostgreSQL cluster initialization, failover mechanisms, and load balancer configurations:
 
-<video src="video/postgress-cluster-demo.mp4" controls width="100%"></video>
+* [PostgreSQL Cluster Demo Video](video/postgress-cluster-demo.mp4)
 
 ---
 
